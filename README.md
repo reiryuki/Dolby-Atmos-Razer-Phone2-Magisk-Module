@@ -27,7 +27,7 @@ https://t.me/androidryukimodsdiscussions/66464
 
 ## Download Links and Changelog
 
-v1.0.8 https://github.com/reiryuki/Dolby-Atmos-Razer-Phone2-Magisk-Module
+v1.0.8 https://move2link.co/93f9c73
 - Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
 - Fix sepolicy denials in Android 17
 
