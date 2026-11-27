@@ -31,7 +31,7 @@ v1.0.8 https://github.com/reiryuki/Dolby-Atmos-Razer-Phone2-Magisk-Module
 - Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
 - Fix sepolicy denials in Android 17
 
-v1.0.7 https://github.com/reiryuki/Dolby-Atmos-Razer-Phone2-Magisk-Module
+v1.0.7 https://move2link.co/7e9f60f
 - Update libmagiskpolicy.so from Magisk (debug) 31.0 (31000)
 - Add a new optional dolby.mod_xml to let users to use any modified/custom dax-default.xml. Please read Optionals below.
 
